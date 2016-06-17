@@ -14,4 +14,4 @@
 
 # Bugs
 
-* [https://github.com/module17/tvscraper/issues/1](Some listings appear as an empty string with (0mins))
+* [Some listings appear as an empty string with (0mins)](https://github.com/module17/tvscraper/issues/1)
