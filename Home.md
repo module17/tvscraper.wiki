@@ -11,6 +11,7 @@
 * Prompt for user input after each step and record to yaml file
 * Implement configurable channel hide list based on channel number
 * Make content within braces dimmer ie. (17mins), (11:00)
+* Use cURL instead of file_get_contents()
 
 # Bugs
 
