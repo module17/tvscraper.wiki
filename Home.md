@@ -10,6 +10,7 @@
 * First-time run of the application will start provider selection flow
 * Prompt for user input after each step and record to yaml file
 * Implement configurable channel hide list based on channel number
+* Make content within braces dimmer ie. (17mins), (11:00)
 
 # Bugs
 
